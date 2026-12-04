@@ -1,0 +1,3 @@
+# E.V.I.E. T3n 2.5B
+
+**Single active development and training path.** Use [the unified training guide](README_UNIFIED.md), [unified model](research/t3n_evie/unified.py), [primary trainer](scaling/evie_t3n_2p5b.py), and [GPU commissioning notebook](notebooks/EVIE_T3n_2p5B_GPU.ipynb). Earlier conventional and experimental runners are historical; the pinned baseline branch is recovery-only. The complete dependency tree is in the combined ZIP provided in the conversation. This repository contains the source patch and notebook, not the full trained archive. No full 2.5B training has been performed.

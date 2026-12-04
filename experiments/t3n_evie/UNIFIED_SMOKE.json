@@ -1,0 +1,26 @@
+{
+  "parameters": 426752,
+  "start_step": 0,
+  "final_step": 4,
+  "initial_validation": {
+    "nll": 5.575646368662516,
+    "bits_per_byte": 8.04395736581997,
+    "positions": 945
+  },
+  "final_validation": {
+    "nll": 5.182714684804281,
+    "bits_per_byte": 7.477076774109543,
+    "positions": 945
+  },
+  "predictions": 504,
+  "seconds": 0.2871957669999574,
+  "device": "cpu",
+  "peak_vram_bytes": null,
+  "exact_model_resume_parity": true,
+  "all_fields_enabled": true,
+  "scope": "Four-update CPU smoke, not generalization or 2.5B training",
+  "tests": {
+    "passed": 73,
+    "skipped": 3
+  }
+}
