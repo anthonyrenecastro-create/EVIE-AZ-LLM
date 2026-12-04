@@ -1,0 +1,17 @@
+{
+  "device": "CPU",
+  "torch": "2.10.0+cpu",
+  "threads": 2,
+  "shape": [
+    1,
+    24,
+    1024,
+    128
+  ],
+  "dtype": "float32",
+  "tile64_seconds": 0.6236251439999876,
+  "tile128_seconds": 0.5374218659999883,
+  "max_abs_difference": 2.086162567138672e-7,
+  "finite": true,
+  "scope": "single attention kernel forward, no full model, no GPU"
+}

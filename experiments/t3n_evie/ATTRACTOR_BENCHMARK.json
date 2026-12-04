@@ -1,0 +1,69 @@
+{
+  "torch": "2.10.0+cpu",
+  "device": "CPU",
+  "threads": 2,
+  "batch": 1,
+  "heads": 4,
+  "head_dim": 32,
+  "dtype": "float32",
+  "tile": 64,
+  "repeats": 5,
+  "rows": [
+    {
+      "length": 32,
+      "max_abs_output_error": 0,
+      "forward": {
+        "reference_ms": 13.11404300000163,
+        "optimized_ms": 0.39198800001827294,
+        "speedup": 33.45521546422417
+      },
+      "forward_backward": {
+        "reference_ms": 38.88601500000277,
+        "optimized_ms": 1.335412000003089,
+        "speedup": 29.119114550350623
+      }
+    },
+    {
+      "length": 64,
+      "max_abs_output_error": 2.9802322387695312e-8,
+      "forward": {
+        "reference_ms": 28.58138399997756,
+        "optimized_ms": 0.8456679999824246,
+        "speedup": 33.79740512892951
+      },
+      "forward_backward": {
+        "reference_ms": 75.0519709999935,
+        "optimized_ms": 2.305376999998998,
+        "speedup": 32.55518338216531
+      }
+    },
+    {
+      "length": 128,
+      "max_abs_output_error": 2.2351741790771484e-8,
+      "forward": {
+        "reference_ms": 64.9448169999971,
+        "optimized_ms": 2.0782060000215097,
+        "speedup": 31.250423201224958
+      },
+      "forward_backward": {
+        "reference_ms": 168.16221900000983,
+        "optimized_ms": 4.160818000002564,
+        "speedup": 40.415663218123505
+      }
+    },
+    {
+      "length": 256,
+      "max_abs_output_error": 1.4901161193847656e-7,
+      "forward": {
+        "reference_ms": 152.50972900000193,
+        "optimized_ms": 3.646516999992855,
+        "speedup": 41.82339723091947
+      },
+      "forward_backward": {
+        "reference_ms": 412.4595529999908,
+        "optimized_ms": 10.532200999989527,
+        "speedup": 39.16176238949494
+      }
+    }
+  ]
+}
