@@ -35,5 +35,4 @@ def main():
         result['rows'].append(row)
     print(json.dumps(result,indent=2))
 
-
 if __name__=='__main__': main()
