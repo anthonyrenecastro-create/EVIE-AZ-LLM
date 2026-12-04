@@ -1,0 +1,11 @@
+{
+  "baseline_commit": "0f75bd5c72e311d44cbade38066660ad20c5de65",
+  "baseline_branch": "baseline/evie-2p5b-locked",
+  "protected_by_server": false,
+  "files": {
+    "scaling/evie_2p5b.py": "876949203963d43e5af6dd390c6022f044d6ef37",
+    "scaling/README.md": "8cc66d0e89939d033c6d6796d945281c70a1bb31",
+    "notebooks/EVIE_2p5B_GPU.ipynb": "c72a9e6d6a908fbf2c6f9ccad83e2daa4765b98e"
+  },
+  "hash_type": "git blob SHA-1"
+}
