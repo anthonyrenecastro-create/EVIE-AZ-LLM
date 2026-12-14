@@ -20,4 +20,4 @@ Open notebooks/EVIE_2p5B_GPU.ipynb in Colab or use a persistent GPU VM. The note
 
 Use the same options and --resume with a larger total --steps to continue, after backing up resume.pt and resume.json. Verify corpus licensing and document-level disjointness. Store large checkpoints outside standard Git.
 
-The previous checkpoint loader's 250M cap remains unchanged. The new runner uses its own resume format and has no production inference adapter, pVRAM acceleration, BlackBox integration, or full distributed pretraining support. This is a commissioning pilot, not a released trained model.
+The previous checkpoint loader's 250M cap remains unchanged. The new runner uses its own resume format and has no production inference adapter, pVRAM acceleration, or full distributed pretraining support. This is a commissioning pilot, not a released trained model.
